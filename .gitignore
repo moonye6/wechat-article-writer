@@ -1,0 +1,39 @@
+# 配置文件（包含敏感信息）
+config.json
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# 微信缓存
+.wechat_article_writer/
+.token_cache.json
+
+# 环境变量
+.env
+.env.*
+
+# 测试输出
+article_*.md
+cover_*.jpg
+inline_*.jpg
+*_wechat.html
+*_metadata.json
